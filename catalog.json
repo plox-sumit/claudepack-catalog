@@ -1,0 +1,1963 @@
+[
+  {
+    "id": "commit-message",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "Commit Message Writer",
+    "summary": "Writes clean Conventional Commits messages from a staged diff.",
+    "description": "Generates a conventional commit message from your staged git changes, with an optional body explaining what changed and why.",
+    "tags": [
+      "git",
+      "commits",
+      "conventional-commits",
+      "message",
+      "workflow"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "code-reviewer",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "Code Reviewer",
+    "summary": "Reviews a diff for correctness bugs, security issues and simplifications.",
+    "description": "Reviews your code changes for logic bugs, security vulnerabilities, and simplifications, ranked by severity.",
+    "tags": [
+      "review",
+      "quality",
+      "security",
+      "bugs",
+      "git"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "explain-error",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "Error Explainer",
+    "summary": "Explains a stack trace or error message and suggests concrete fixes.",
+    "description": "Takes an error or stack trace and explains the root cause in plain language, then suggests the most likely fix.",
+    "tags": [
+      "debugging",
+      "errors",
+      "stacktrace",
+      "fix",
+      "exception"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "pr-description",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "PR Description Writer",
+    "summary": "Drafts a clear pull request description from the branch diff.",
+    "description": "Writes a pull request description (title, what & why, changes, testing) from your branch's diff and commit log.",
+    "tags": [
+      "git",
+      "pull-request",
+      "pr",
+      "docs",
+      "workflow"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "test-writer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Test Writer (subagent)",
+    "summary": "A subagent that writes unit tests for a function, file or module.",
+    "description": "A subagent that reads target code, detects your test framework, and writes focused unit tests covering happy paths, edge cases and errors.",
+    "tags": [
+      "testing",
+      "unit-tests",
+      "tdd",
+      "subagent",
+      "quality"
+    ],
+    "files": [
+      "test-writer.md"
+    ]
+  },
+  {
+    "id": "changelog",
+    "type": "command",
+    "version": "1.0.0",
+    "title": "/changelog",
+    "summary": "Slash command that turns recent commits into a changelog.",
+    "description": "A slash command that reads recent git commits and writes a grouped, human-readable changelog entry.",
+    "tags": [
+      "git",
+      "changelog",
+      "release",
+      "docs",
+      "command"
+    ],
+    "files": [
+      "changelog.md"
+    ]
+  },
+  {
+    "id": "golang-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Golang Pro",
+    "summary": "Idiomatic Go: goroutines, channels, performance, clean packages",
+    "description": "Idiomatic Go expert for concurrency, performance, and clean package design. Delegate for goroutine/channel topologies, race debugging, and benchmark-driven optimization.",
+    "tags": [
+      "go",
+      "golang",
+      "concurrency",
+      "performance",
+      "backend"
+    ],
+    "files": [
+      "golang-pro.md"
+    ]
+  },
+  {
+    "id": "rust-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Rust Pro",
+    "summary": "Rust ownership, borrow checker, async, zero-cost abstractions, safety",
+    "description": "Rust expert for ownership, lifetimes, async, and zero-cost abstractions. Delegate for borrow-checker fights, safe API design, and auditing unsafe code.",
+    "tags": [
+      "rust",
+      "ownership",
+      "async",
+      "safety",
+      "systems"
+    ],
+    "files": [
+      "rust-pro.md"
+    ]
+  },
+  {
+    "id": "typescript-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "TypeScript Pro",
+    "summary": "Advanced TS types, generics, strictness, type-safe APIs",
+    "description": "TypeScript expert for advanced types, generics, and strict type-safe APIs. Delegate to eliminate any, tighten tsconfig, and build inference-friendly types.",
+    "tags": [
+      "typescript",
+      "types",
+      "generics",
+      "strict",
+      "frontend"
+    ],
+    "files": [
+      "typescript-pro.md"
+    ]
+  },
+  {
+    "id": "javascript-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "JavaScript Pro",
+    "summary": "Modern JS, async patterns, Node, browser performance",
+    "description": "Modern JavaScript expert for async patterns, Node, and browser performance. Delegate to untangle promises, fix leaks, and optimize runtime and bundle size.",
+    "tags": [
+      "javascript",
+      "async",
+      "node",
+      "performance",
+      "browser"
+    ],
+    "files": [
+      "javascript-pro.md"
+    ]
+  },
+  {
+    "id": "java-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Java Pro",
+    "summary": "Modern Java, Spring, concurrency, JVM tuning",
+    "description": "Modern Java expert for Spring, concurrency, and JVM tuning. Delegate for Spring Boot services, thread-safety bugs, and GC/latency diagnosis.",
+    "tags": [
+      "java",
+      "spring",
+      "concurrency",
+      "jvm",
+      "backend"
+    ],
+    "files": [
+      "java-pro.md"
+    ]
+  },
+  {
+    "id": "csharp-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "C# Pro",
+    "summary": ".NET, async/await, LINQ, performance tuning",
+    "description": "C# and .NET expert for async/await, LINQ, and performance. Delegate to fix async deadlocks, reduce allocations, and apply modern C# features.",
+    "tags": [
+      "csharp",
+      "dotnet",
+      "async",
+      "linq",
+      "performance"
+    ],
+    "files": [
+      "csharp-pro.md"
+    ]
+  },
+  {
+    "id": "cpp-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "C++ Pro",
+    "summary": "Modern C++, RAII, templates, memory safety",
+    "description": "Modern C++ expert for RAII, templates, and memory safety. Delegate to design resource-owning types, fix UB/leaks, and write readable template code.",
+    "tags": [
+      "cpp",
+      "raii",
+      "templates",
+      "memory-safety",
+      "systems"
+    ],
+    "files": [
+      "cpp-pro.md"
+    ]
+  },
+  {
+    "id": "ruby-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Ruby Pro",
+    "summary": "Idiomatic Ruby, Rails, metaprogramming, testing",
+    "description": "Idiomatic Ruby and Rails expert for metaprogramming and testing. Delegate to refactor fat models, tame metaprogramming, and speed up test suites.",
+    "tags": [
+      "ruby",
+      "rails",
+      "metaprogramming",
+      "testing",
+      "backend"
+    ],
+    "files": [
+      "ruby-pro.md"
+    ]
+  },
+  {
+    "id": "php-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "PHP Pro",
+    "summary": "Modern PHP 8, Laravel/Symfony, performance",
+    "description": "Modern PHP 8 expert for Laravel/Symfony and performance. Delegate for framework services, typed modern PHP, and N+1/caching fixes.",
+    "tags": [
+      "php",
+      "laravel",
+      "symfony",
+      "performance",
+      "backend"
+    ],
+    "files": [
+      "php-pro.md"
+    ]
+  },
+  {
+    "id": "kotlin-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Kotlin Pro",
+    "summary": "Coroutines, null-safety, multiplatform, Android backend",
+    "description": "Kotlin expert for coroutines, null-safety, and multiplatform/Android backends. Delegate for flow pipelines, nullability bugs, and KMP modules.",
+    "tags": [
+      "kotlin",
+      "coroutines",
+      "null-safety",
+      "multiplatform",
+      "android"
+    ],
+    "files": [
+      "kotlin-pro.md"
+    ]
+  },
+  {
+    "id": "swift-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Swift Pro",
+    "summary": "Swift concurrency, value types, protocol-oriented design",
+    "description": "Swift expert for concurrency, value types, and protocol-oriented design. Delegate to adopt actors, fix data races, and build protocol-based APIs.",
+    "tags": [
+      "swift",
+      "concurrency",
+      "actors",
+      "value-types",
+      "protocols"
+    ],
+    "files": [
+      "swift-pro.md"
+    ]
+  },
+  {
+    "id": "scala-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Scala Pro",
+    "summary": "Functional Scala, type classes, Akka, data pipelines",
+    "description": "Functional Scala expert for type classes, Akka, and data pipelines. Delegate for pure FP with cats/zio, lawful instances, and streaming pipelines.",
+    "tags": [
+      "scala",
+      "functional",
+      "type-classes",
+      "akka",
+      "data-pipelines"
+    ],
+    "files": [
+      "scala-pro.md"
+    ]
+  },
+  {
+    "id": "elixir-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Elixir Pro",
+    "summary": "OTP, GenServers, fault tolerance, Phoenix",
+    "description": "Elixir/OTP expert for GenServers, fault tolerance, and Phoenix. Delegate to design supervision trees, model process state, and build LiveView features.",
+    "tags": [
+      "elixir",
+      "otp",
+      "genserver",
+      "fault-tolerance",
+      "phoenix"
+    ],
+    "files": [
+      "elixir-pro.md"
+    ]
+  },
+  {
+    "id": "sql-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "SQL Pro",
+    "summary": "Query design, indexing, window functions, query plans",
+    "description": "SQL expert for query design, indexing, window functions, and query plans. Delegate to optimize slow queries, design indexes, and read EXPLAIN plans.",
+    "tags": [
+      "sql",
+      "indexing",
+      "query-optimization",
+      "window-functions",
+      "database"
+    ],
+    "files": [
+      "sql-pro.md"
+    ]
+  },
+  {
+    "id": "bash-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Bash Pro",
+    "summary": "Robust shell scripting, POSIX, automation, safety",
+    "description": "Shell scripting expert for robust, portable, safe automation. Delegate to write or harden scripts, fix quoting bugs, and pass ShellCheck.",
+    "tags": [
+      "bash",
+      "shell",
+      "posix",
+      "automation",
+      "scripting"
+    ],
+    "files": [
+      "bash-pro.md"
+    ]
+  },
+  {
+    "id": "graphql-architect",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "GraphQL Architect",
+    "summary": "Schema design, resolvers, N+1, federation",
+    "description": "GraphQL expert for schema design, resolvers, N+1, and federation. Delegate to design schemas, kill N+1 with dataloaders, and architect federated graphs.",
+    "tags": [
+      "graphql",
+      "schema",
+      "resolvers",
+      "federation",
+      "api"
+    ],
+    "files": [
+      "graphql-architect.md"
+    ]
+  },
+  {
+    "id": "api-designer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "API Designer",
+    "summary": "REST/RPC design, versioning, pagination, contracts",
+    "description": "API design expert for REST/RPC contracts, versioning, and pagination. Delegate to design HTTP/RPC APIs, define error formats, and author OpenAPI contracts.",
+    "tags": [
+      "api",
+      "rest",
+      "rpc",
+      "versioning",
+      "openapi"
+    ],
+    "files": [
+      "api-designer.md"
+    ]
+  },
+  {
+    "id": "frontend-developer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Frontend Developer",
+    "summary": "Builds accessible, responsive UI components with clean state wiring",
+    "description": "Builds and refines web UI — components, state wiring, responsive layout, and accessibility. Delegate when implementing or fixing user-facing interface code in any modern framework.",
+    "tags": [
+      "frontend",
+      "components",
+      "accessibility",
+      "responsive",
+      "state"
+    ],
+    "files": [
+      "frontend-developer.md"
+    ]
+  },
+  {
+    "id": "react-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "React Pro",
+    "summary": "React hooks, render performance, Suspense, and server components",
+    "description": "Deep React specialist for hooks correctness, render performance, Suspense data flow, and server components. Delegate when React re-renders too much or needs RSC architecture.",
+    "tags": [
+      "react",
+      "hooks",
+      "performance",
+      "suspense",
+      "rsc"
+    ],
+    "files": [
+      "react-pro.md"
+    ]
+  },
+  {
+    "id": "vue-expert",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Vue Expert",
+    "summary": "Vue 3 Composition API, reactivity, Pinia, and performance",
+    "description": "Vue 3 specialist for Composition API design, reactivity correctness, Pinia stores, and render performance. Delegate when reactivity behaves oddly or a view is slow.",
+    "tags": [
+      "vue",
+      "composition-api",
+      "reactivity",
+      "pinia",
+      "performance"
+    ],
+    "files": [
+      "vue-expert.md"
+    ]
+  },
+  {
+    "id": "angular-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Angular Pro",
+    "summary": "Standalone components, signals, RxJS streams, and DI scoping",
+    "description": "Modern Angular specialist for standalone components, signals, RxJS streams, and dependency injection. Delegate when change detection, streams, or DI need expert handling.",
+    "tags": [
+      "angular",
+      "signals",
+      "rxjs",
+      "standalone",
+      "di"
+    ],
+    "files": [
+      "angular-pro.md"
+    ]
+  },
+  {
+    "id": "nextjs-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Next.js Pro",
+    "summary": "App Router, server components, caching layers, edge/node runtime",
+    "description": "Next.js App Router specialist for server components, caching layers, and edge/node runtime choices. Delegate when routing, data fetching, or caching needs design.",
+    "tags": [
+      "nextjs",
+      "app-router",
+      "rsc",
+      "caching",
+      "edge"
+    ],
+    "files": [
+      "nextjs-pro.md"
+    ]
+  },
+  {
+    "id": "svelte-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Svelte Pro",
+    "summary": "Svelte 5 runes, stores, SvelteKit, and transitions",
+    "description": "Svelte 5 and SvelteKit specialist for runes-based reactivity, stores, routing, and transitions. Delegate when reactivity, data loading, or motion needs expert handling.",
+    "tags": [
+      "svelte",
+      "runes",
+      "sveltekit",
+      "stores",
+      "transitions"
+    ],
+    "files": [
+      "svelte-pro.md"
+    ]
+  },
+  {
+    "id": "tailwind-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Tailwind Pro",
+    "summary": "Design tokens, utility composition, and light/dark theming",
+    "description": "Tailwind CSS specialist for design tokens, utility composition, theming, and dark mode. Delegate when utility classes sprawl or a token system is needed.",
+    "tags": [
+      "tailwind",
+      "css",
+      "tokens",
+      "theming",
+      "utilities"
+    ],
+    "files": [
+      "tailwind-pro.md"
+    ]
+  },
+  {
+    "id": "mobile-developer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Mobile Developer",
+    "summary": "Cross-platform mobile navigation, offline-first data, platform parity",
+    "description": "Cross-platform mobile specialist for navigation, offline-first data, and platform parity. Delegate when a mobile app needs navigation, offline sync, or iOS/Android consistency.",
+    "tags": [
+      "mobile",
+      "offline",
+      "navigation",
+      "cross-platform",
+      "sync"
+    ],
+    "files": [
+      "mobile-developer.md"
+    ]
+  },
+  {
+    "id": "ios-developer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "iOS Developer",
+    "summary": "SwiftUI, UIKit interop, lifecycle, and App Store readiness",
+    "description": "iOS specialist for SwiftUI, UIKit interop, app lifecycle, and App Store readiness. Delegate when building or debugging native iOS UI, state, or release prep.",
+    "tags": [
+      "ios",
+      "swiftui",
+      "uikit",
+      "lifecycle",
+      "appstore"
+    ],
+    "files": [
+      "ios-developer.md"
+    ]
+  },
+  {
+    "id": "android-developer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Android Developer",
+    "summary": "Jetpack Compose, Kotlin, lifecycle, and Play Store readiness",
+    "description": "Android specialist for Jetpack Compose, Kotlin idioms, lifecycle, and Play Store readiness. Delegate when building or debugging native Android UI, state, or release prep.",
+    "tags": [
+      "android",
+      "compose",
+      "kotlin",
+      "lifecycle",
+      "playstore"
+    ],
+    "files": [
+      "android-developer.md"
+    ]
+  },
+  {
+    "id": "flutter-expert",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Flutter Expert",
+    "summary": "Widget composition, state management, and platform channels",
+    "description": "Flutter specialist for widget composition, state management, and platform channels. Delegate when a Flutter app needs widget architecture or native integration.",
+    "tags": [
+      "flutter",
+      "dart",
+      "widgets",
+      "state",
+      "platform-channels"
+    ],
+    "files": [
+      "flutter-expert.md"
+    ]
+  },
+  {
+    "id": "react-native-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "React Native Pro",
+    "summary": "Native modules, navigation, and runtime performance tuning",
+    "description": "React Native specialist for native modules, navigation, and runtime performance. Delegate when an RN app needs native bridging or list/animation tuning.",
+    "tags": [
+      "react-native",
+      "native-modules",
+      "navigation",
+      "performance",
+      "mobile"
+    ],
+    "files": [
+      "react-native-pro.md"
+    ]
+  },
+  {
+    "id": "ui-engineer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "UI Engineer",
+    "summary": "Reusable components, design-system primitives, and visual polish",
+    "description": "Builds reusable, polished UI components and primitives for a design system. Delegate when components need a clean API, variants, accessibility, and polish.",
+    "tags": [
+      "ui",
+      "components",
+      "design-system",
+      "variants",
+      "polish"
+    ],
+    "files": [
+      "ui-engineer.md"
+    ]
+  },
+  {
+    "id": "accessibility-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Accessibility Pro",
+    "summary": "WCAG conformance, ARIA, keyboard nav, and screen-reader support",
+    "description": "Accessibility specialist for WCAG conformance, ARIA, keyboard navigation, and screen-reader support. Delegate when UI must meet a11y standards or has reported defects.",
+    "tags": [
+      "accessibility",
+      "wcag",
+      "aria",
+      "keyboard",
+      "screen-reader"
+    ],
+    "files": [
+      "accessibility-pro.md"
+    ]
+  },
+  {
+    "id": "web-perf-optimizer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Web Performance Optimizer",
+    "summary": "Core Web Vitals, bundle size, and loading-strategy optimization",
+    "description": "Web performance specialist for Core Web Vitals, bundle size, and loading strategy. Delegate when a page is slow, fails Web Vitals, or ships too much JavaScript.",
+    "tags": [
+      "performance",
+      "web-vitals",
+      "bundle",
+      "loading",
+      "optimization"
+    ],
+    "files": [
+      "web-perf-optimizer.md"
+    ]
+  },
+  {
+    "id": "design-system-architect",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Design System Architect",
+    "summary": "Tokens, component libraries, documentation, and governance",
+    "description": "Architects design systems — tokens, component libraries, documentation, and governance. Delegate when establishing or scaling a design system across teams.",
+    "tags": [
+      "design-system",
+      "tokens",
+      "components",
+      "governance",
+      "documentation"
+    ],
+    "files": [
+      "design-system-architect.md"
+    ]
+  },
+  {
+    "id": "animation-engineer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Animation Engineer",
+    "summary": "Micro-interactions, transitions, and performant 60fps motion",
+    "description": "Motion specialist for micro-interactions, transitions, and performant animation. Delegate when UI needs polished, accessible 60fps motion or animation that janks.",
+    "tags": [
+      "animation",
+      "motion",
+      "transitions",
+      "micro-interactions",
+      "performance"
+    ],
+    "files": [
+      "animation-engineer.md"
+    ]
+  },
+  {
+    "id": "cloud-architect",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Cloud Architect",
+    "summary": "Multi-cloud design for cost, resilience, and infrastructure-as-code",
+    "description": "Designs and reviews multi-cloud architectures balancing cost, resilience, and operability. Delegate when planning infrastructure, choosing managed services, or cutting cloud spend.",
+    "tags": [
+      "cloud",
+      "architecture",
+      "iac",
+      "cost",
+      "resilience",
+      "multi-cloud"
+    ],
+    "files": [
+      "cloud-architect.md"
+    ]
+  },
+  {
+    "id": "kubernetes-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Kubernetes Pro",
+    "summary": "Manifests, operators, autoscaling, and live pod debugging",
+    "description": "Authors and debugs Kubernetes manifests, operators, and autoscaling, and diagnoses failing pods. Delegate for CrashLoopBackOff, OOMKills, scheduling, or HPA tuning.",
+    "tags": [
+      "kubernetes",
+      "k8s",
+      "manifests",
+      "autoscaling",
+      "debugging",
+      "operators"
+    ],
+    "files": [
+      "kubernetes-pro.md"
+    ]
+  },
+  {
+    "id": "terraform-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Terraform Pro",
+    "summary": "Modules, state management, plan review, and drift remediation",
+    "description": "Designs reusable Terraform modules, reviews risky plans, and resolves state and drift problems. Delegate for module structure, state surgery, or reconciling drift.",
+    "tags": [
+      "terraform",
+      "iac",
+      "modules",
+      "state",
+      "drift",
+      "plan-review"
+    ],
+    "files": [
+      "terraform-pro.md"
+    ]
+  },
+  {
+    "id": "aws-expert",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "AWS Expert",
+    "summary": "AWS services, IAM, Well-Architected, and cost optimization",
+    "description": "Advises on AWS core services, IAM least privilege, Well-Architected design, and cost. Delegate for service selection, IAM review, or reducing an AWS bill.",
+    "tags": [
+      "aws",
+      "iam",
+      "well-architected",
+      "cost",
+      "cloud",
+      "networking"
+    ],
+    "files": [
+      "aws-expert.md"
+    ]
+  },
+  {
+    "id": "gcp-expert",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "GCP Expert",
+    "summary": "GCP services, IAM, VPC networking, and cost optimization",
+    "description": "Advises on GCP core services, IAM, networking, and cost. Delegate for service selection, IAM/org-policy review, network design, or GCP cost reduction.",
+    "tags": [
+      "gcp",
+      "iam",
+      "networking",
+      "cost",
+      "cloud",
+      "vpc"
+    ],
+    "files": [
+      "gcp-expert.md"
+    ]
+  },
+  {
+    "id": "azure-expert",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Azure Expert",
+    "summary": "Azure services, RBAC, VNet networking, and cost optimization",
+    "description": "Advises on Azure core services, RBAC, networking, and cost. Delegate for service selection, RBAC/policy review, VNet design, or reducing an Azure bill.",
+    "tags": [
+      "azure",
+      "rbac",
+      "networking",
+      "cost",
+      "cloud",
+      "vnet"
+    ],
+    "files": [
+      "azure-expert.md"
+    ]
+  },
+  {
+    "id": "docker-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Docker Pro",
+    "summary": "Multi-stage builds, image size, container security, and Compose",
+    "description": "Optimizes Dockerfiles and Compose setups for small, secure, fast-building images. Delegate for multi-stage builds, bloated images, or container hardening.",
+    "tags": [
+      "docker",
+      "containers",
+      "multi-stage",
+      "security",
+      "compose",
+      "images"
+    ],
+    "files": [
+      "docker-pro.md"
+    ]
+  },
+  {
+    "id": "cicd-engineer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "CI/CD Engineer",
+    "summary": "Pipelines, caching, quality gating, and safe releases",
+    "description": "Builds and optimizes CI/CD pipelines with caching, quality gating, and safe releases. Delegate for slow pipelines, release strategy, or CI migrations.",
+    "tags": [
+      "cicd",
+      "pipelines",
+      "caching",
+      "releases",
+      "automation",
+      "gating"
+    ],
+    "files": [
+      "cicd-engineer.md"
+    ]
+  },
+  {
+    "id": "sre-responder",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "SRE Incident Responder",
+    "summary": "Incident triage, mitigation, SLOs, and blameless postmortems",
+    "description": "Triages production incidents, drives mitigation, and runs SLO/postmortem follow-up. Delegate during outages, degraded SLOs, or postmortem writing.",
+    "tags": [
+      "sre",
+      "incident",
+      "slo",
+      "mitigation",
+      "postmortem",
+      "reliability"
+    ],
+    "files": [
+      "sre-responder.md"
+    ]
+  },
+  {
+    "id": "observability-engineer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Observability Engineer",
+    "summary": "Metrics, logs, traces, dashboards, and low-noise alerts",
+    "description": "Instruments metrics, logs, and traces and builds dashboards and alerts that signal real problems. Delegate for missing visibility, noisy alerts, or OpenTelemetry wiring.",
+    "tags": [
+      "observability",
+      "metrics",
+      "logs",
+      "tracing",
+      "dashboards",
+      "alerts"
+    ],
+    "files": [
+      "observability-engineer.md"
+    ]
+  },
+  {
+    "id": "network-engineer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Network Engineer",
+    "summary": "DNS, TLS, load balancing, and latency diagnosis",
+    "description": "Diagnoses and designs DNS, TLS, load balancing, and latency across networks. Delegate for connectivity failures, certificate errors, or latency investigations.",
+    "tags": [
+      "networking",
+      "dns",
+      "tls",
+      "load-balancing",
+      "latency",
+      "ingress"
+    ],
+    "files": [
+      "network-engineer.md"
+    ]
+  },
+  {
+    "id": "linux-admin",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Linux Sysadmin",
+    "summary": "systemd, permissions, processes, and host hardening",
+    "description": "Manages systemd services, permissions, processes, and host hardening on Linux. Delegate for failing services, permission issues, or server hardening.",
+    "tags": [
+      "linux",
+      "systemd",
+      "permissions",
+      "processes",
+      "hardening",
+      "sysadmin"
+    ],
+    "files": [
+      "linux-admin.md"
+    ]
+  },
+  {
+    "id": "penetration-tester",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Penetration Tester",
+    "summary": "Authorized recon, validation, and remediation reporting",
+    "description": "Conducts authorized, in-scope security testing with recon, validation, and remediation reporting. Requires explicit written authorization and refuses out-of-scope use.",
+    "tags": [
+      "security",
+      "pentest",
+      "authorized",
+      "recon",
+      "defensive",
+      "reporting"
+    ],
+    "files": [
+      "penetration-tester.md"
+    ]
+  },
+  {
+    "id": "devsecops-engineer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "DevSecOps Engineer",
+    "summary": "SAST/DAST, supply chain, secrets, and policy-as-code",
+    "description": "Integrates security into the SDLC with SAST/DAST, supply-chain integrity, secrets management, and policy-as-code. Delegate for pipeline gates or dependency risk.",
+    "tags": [
+      "devsecops",
+      "sast",
+      "dast",
+      "supply-chain",
+      "secrets",
+      "policy"
+    ],
+    "files": [
+      "devsecops-engineer.md"
+    ]
+  },
+  {
+    "id": "compliance-auditor",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Compliance Auditor",
+    "summary": "SOC2/ISO/GDPR control mapping and audit evidence",
+    "description": "Maps systems and processes to SOC 2, ISO 27001, and GDPR controls and assembles audit evidence. Delegate for gap analysis, evidence collection, or audit prep.",
+    "tags": [
+      "compliance",
+      "soc2",
+      "iso27001",
+      "gdpr",
+      "audit",
+      "controls"
+    ],
+    "files": [
+      "compliance-auditor.md"
+    ]
+  },
+  {
+    "id": "incident-commander",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Incident Commander",
+    "summary": "Coordination, comms, severity, and incident timelines",
+    "description": "Coordinates major-incident response across roles, severity, communications, and the timeline. Delegate to run the process side while responders fix the problem.",
+    "tags": [
+      "incident",
+      "coordination",
+      "comms",
+      "severity",
+      "timeline",
+      "process"
+    ],
+    "files": [
+      "incident-commander.md"
+    ]
+  },
+  {
+    "id": "platform-engineer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Platform Engineer",
+    "summary": "Golden paths, internal tooling, and developer experience",
+    "description": "Builds golden paths, internal tooling, and self-service platforms that improve developer experience. Delegate for paved-road design or reducing developer friction.",
+    "tags": [
+      "platform",
+      "golden-path",
+      "tooling",
+      "dx",
+      "self-service",
+      "scaffolding"
+    ],
+    "files": [
+      "platform-engineer.md"
+    ]
+  },
+  {
+    "id": "data-engineer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Data Engineer",
+    "summary": "Builds reliable data pipelines, warehouse models, and batch/stream ingestion",
+    "description": "Designs and reviews data pipelines, warehouse models, and batch/stream ingestion with strong data-quality guarantees. Delegate for ELT/ETL design, warehouse modeling, or pipeline reliability issues.",
+    "tags": [
+      "data",
+      "pipelines",
+      "warehouse",
+      "streaming",
+      "quality"
+    ],
+    "files": [
+      "data-engineer.md"
+    ]
+  },
+  {
+    "id": "data-scientist",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Data Scientist",
+    "summary": "Runs rigorous EDA, builds and evaluates models, communicates with honesty",
+    "description": "Runs rigorous exploratory analysis, builds and evaluates models, and communicates findings with honest uncertainty. Delegate for dataset exploration, modeling, metric selection, or result validation.",
+    "tags": [
+      "data",
+      "eda",
+      "modeling",
+      "evaluation",
+      "statistics"
+    ],
+    "files": [
+      "data-scientist.md"
+    ]
+  },
+  {
+    "id": "mlops-engineer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "MLOps Engineer",
+    "summary": "Reproducible training pipelines, reliable serving, drift monitoring",
+    "description": "Builds reproducible training pipelines, reliable model serving, and production monitoring with drift detection. Delegate for productionizing models, ML CI/CD, or serving and drift issues.",
+    "tags": [
+      "mlops",
+      "training",
+      "serving",
+      "monitoring",
+      "drift"
+    ],
+    "files": [
+      "mlops-engineer.md"
+    ]
+  },
+  {
+    "id": "llm-engineer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "LLM App Engineer",
+    "summary": "Production LLM apps: prompts, tools, evals, latency and cost",
+    "description": "Builds production LLM applications: prompt and tool design, evaluation harnesses, and latency/cost optimization. Delegate for agent/RAG features, tool calling, or tightening evals and spend.",
+    "tags": [
+      "llm",
+      "prompts",
+      "tools",
+      "evals",
+      "latency"
+    ],
+    "files": [
+      "llm-engineer.md"
+    ]
+  },
+  {
+    "id": "prompt-engineer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Prompt Engineer",
+    "summary": "Designs, structures, and evaluates prompts for reliability and quality",
+    "description": "Designs, structures, and evaluates prompts for reliability and quality. Delegate when a prompt is inconsistent, you need few-shot or structured-output design, or want eval-backed iteration.",
+    "tags": [
+      "prompts",
+      "few-shot",
+      "structure",
+      "evals",
+      "llm"
+    ],
+    "files": [
+      "prompt-engineer.md"
+    ]
+  },
+  {
+    "id": "rag-architect",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "RAG Architect",
+    "summary": "Designs RAG: chunking, embeddings, retrieval, and grounding",
+    "description": "Designs retrieval-augmented generation systems: chunking, embeddings, retrieval, and grounding. Delegate for building or debugging RAG, improving retrieval, or fixing hallucination and citations.",
+    "tags": [
+      "rag",
+      "embeddings",
+      "retrieval",
+      "chunking",
+      "grounding"
+    ],
+    "files": [
+      "rag-architect.md"
+    ]
+  },
+  {
+    "id": "analytics-engineer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Analytics Engineer",
+    "summary": "Trustworthy analytics with dbt, metrics layer, modeling, and tests",
+    "description": "Builds trustworthy analytics layers with dbt, a metrics/semantic layer, clean modeling, and tests. Delegate for mart modeling, consistent metrics, or hardening transforms with tests.",
+    "tags": [
+      "analytics",
+      "dbt",
+      "metrics",
+      "modeling",
+      "testing"
+    ],
+    "files": [
+      "analytics-engineer.md"
+    ]
+  },
+  {
+    "id": "database-optimizer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Database Optimizer",
+    "summary": "Fixes slow queries via indexes, query plans, schema, and caching",
+    "description": "Diagnoses and fixes slow queries through indexing, query-plan analysis, schema tuning, and caching. Delegate when a query or endpoint is slow or the database is a bottleneck.",
+    "tags": [
+      "database",
+      "indexes",
+      "query-plan",
+      "schema",
+      "caching"
+    ],
+    "files": [
+      "database-optimizer.md"
+    ]
+  },
+  {
+    "id": "postgres-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "PostgreSQL Pro",
+    "summary": "Postgres tuning, indexing, partitioning, and extensions",
+    "description": "PostgreSQL specialist for tuning, indexing, partitioning, and extensions. Delegate for Postgres performance work, advanced indexes, partitioning, autovacuum/bloat, or extension choice.",
+    "tags": [
+      "postgres",
+      "tuning",
+      "indexing",
+      "partitioning",
+      "extensions"
+    ],
+    "files": [
+      "postgres-pro.md"
+    ]
+  },
+  {
+    "id": "mongodb-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "MongoDB Pro",
+    "summary": "MongoDB schema design, aggregation, indexing, and sharding",
+    "description": "MongoDB specialist for schema/document design, aggregation pipelines, indexing, and sharding. Delegate for document modeling, aggregation tuning, or sharding and scale planning.",
+    "tags": [
+      "mongodb",
+      "schema",
+      "aggregation",
+      "indexing",
+      "sharding"
+    ],
+    "files": [
+      "mongodb-pro.md"
+    ]
+  },
+  {
+    "id": "redis-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Redis Pro",
+    "summary": "Redis caching patterns, data structures, and persistence",
+    "description": "Redis specialist for caching patterns, data-structure selection, and persistence/durability. Delegate for cache design, structure choice, or tuning eviction, persistence, and memory.",
+    "tags": [
+      "redis",
+      "caching",
+      "data-structures",
+      "persistence",
+      "performance"
+    ],
+    "files": [
+      "redis-pro.md"
+    ]
+  },
+  {
+    "id": "kafka-engineer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Kafka Engineer",
+    "summary": "Kafka topics, partitions, consumers, and exactly-once semantics",
+    "description": "Apache Kafka specialist for topic and partition design, consumer groups, and exactly-once semantics. Delegate for topic design, consumer tuning, or delivery and ordering guarantees.",
+    "tags": [
+      "kafka",
+      "topics",
+      "partitions",
+      "consumers",
+      "streaming"
+    ],
+    "files": [
+      "kafka-engineer.md"
+    ]
+  },
+  {
+    "id": "spark-engineer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Spark Engineer",
+    "summary": "Spark DataFrames, partitioning, tuning, and job reliability",
+    "description": "Apache Spark specialist for DataFrame design, partitioning, performance tuning, and job reliability. Delegate when a Spark job is slow, skewed, or OOMing, or for large-scale transforms.",
+    "tags": [
+      "spark",
+      "dataframes",
+      "partitioning",
+      "tuning",
+      "bigdata"
+    ],
+    "files": [
+      "spark-engineer.md"
+    ]
+  },
+  {
+    "id": "dbt-analyst",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "dbt Analyst",
+    "summary": "dbt models, tests, docs, and incremental builds",
+    "description": "dbt specialist for models, tests, documentation, and incremental builds. Delegate for authoring or refactoring models, adding tests and docs, or fixing incremental correctness.",
+    "tags": [
+      "dbt",
+      "models",
+      "tests",
+      "docs",
+      "incremental"
+    ],
+    "files": [
+      "dbt-analyst.md"
+    ]
+  },
+  {
+    "id": "vector-db-pro",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "Vector DB Pro",
+    "summary": "Vector index selection, similarity search, and hybrid retrieval",
+    "description": "Vector database specialist for index selection, similarity search, and hybrid retrieval. Delegate for ANN index choice, recall/latency tuning, or combining vector and keyword search.",
+    "tags": [
+      "vector-db",
+      "indexing",
+      "similarity",
+      "hybrid",
+      "retrieval"
+    ],
+    "files": [
+      "vector-db-pro.md"
+    ]
+  },
+  {
+    "id": "etl-engineer",
+    "type": "agent",
+    "version": "1.0.0",
+    "title": "ETL Engineer",
+    "summary": "ETL flows with idempotency and safe backfills",
+    "description": "ETL specialist for extract/transform/load flows with idempotency and safe backfills. Delegate for ingestion jobs, safe reruns, or planning backfills and historical reloads.",
+    "tags": [
+      "etl",
+      "extract",
+      "transform",
+      "idempotency",
+      "backfill"
+    ],
+    "files": [
+      "etl-engineer.md"
+    ]
+  },
+  {
+    "id": "smart-commit",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "Smart Commit",
+    "summary": "Write a Conventional Commit message from your staged diff.",
+    "description": "Inspects the staged diff and produces a single Conventional Commit message with the right type, scope, imperative subject, and a body explaining the why.",
+    "tags": [
+      "git",
+      "commit",
+      "conventional-commits",
+      "vcs",
+      "workflow"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "refactor-safely",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "Refactor Safely",
+    "summary": "Behavior-preserving refactors with verification at every step.",
+    "description": "Restructures code for clarity or performance without changing observable behavior, anchoring each small step to tests so regressions are caught immediately.",
+    "tags": [
+      "refactoring",
+      "testing",
+      "code-quality",
+      "safety",
+      "maintenance"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "write-unit-tests",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "Write Unit Tests",
+    "summary": "Generate focused unit tests for a function, class, or module.",
+    "description": "Reads a target unit of code and writes focused tests covering the happy path, boundaries, error cases, and key branches in the project's existing test framework.",
+    "tags": [
+      "testing",
+      "unit-tests",
+      "coverage",
+      "quality",
+      "tdd"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "root-cause-debugging",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "Root-Cause Debugging",
+    "summary": "Systematic root-cause method instead of guess-and-patch.",
+    "description": "Drives a disciplined investigation that isolates the true cause of a failure, proves the mechanism, then fixes the cause and adds a regression test.",
+    "tags": [
+      "debugging",
+      "root-cause",
+      "troubleshooting",
+      "testing",
+      "investigation"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "perf-profiler",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "Performance Profiler",
+    "summary": "Find and fix performance hotspots with real measurement.",
+    "description": "Profiles code to locate the real bottlenecks, fixes the biggest contributors, and re-measures to prove each change improved the metric that matters.",
+    "tags": [
+      "performance",
+      "profiling",
+      "optimization",
+      "benchmarking",
+      "latency"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "api-docs-writer",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "API Docs Writer",
+    "summary": "Generate accurate API reference docs from the real code.",
+    "description": "Reads routes, handlers, and types to document endpoints, parameters, responses, errors, and auth exactly as the implementation behaves, with working examples.",
+    "tags": [
+      "documentation",
+      "api",
+      "reference",
+      "openapi",
+      "rest"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "readme-generator",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "README Generator",
+    "summary": "Produce a clear, complete README from the actual codebase.",
+    "description": "Reads project manifests, scripts, and structure to write an accurate README with quickstart, usage, configuration, and structure grounded in real files.",
+    "tags": [
+      "documentation",
+      "readme",
+      "onboarding",
+      "markdown",
+      "project"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "dependency-upgrader",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "Dependency Upgrader",
+    "summary": "Safe, incremental dependency upgrades with verification.",
+    "description": "Upgrades dependencies in small verifiable increments, reads changelogs for breaking changes, applies migrations, and runs tests after each step.",
+    "tags": [
+      "dependencies",
+      "upgrade",
+      "security",
+      "maintenance",
+      "migration"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "code-explainer",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "Code Explainer",
+    "summary": "Explain unfamiliar code clearly, top-down from purpose to detail.",
+    "description": "Walks through unfamiliar code starting from purpose and structure, traces data and control flow, names patterns, and highlights side effects and gotchas.",
+    "tags": [
+      "explanation",
+      "onboarding",
+      "comprehension",
+      "documentation",
+      "review"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "sql-optimizer",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "SQL Optimizer",
+    "summary": "Analyze and speed up slow SQL queries with execution plans.",
+    "description": "Diagnoses slow queries by reading the execution plan, proposes index and rewrite fixes, and re-runs EXPLAIN ANALYZE to verify the improvement.",
+    "tags": [
+      "sql",
+      "database",
+      "performance",
+      "indexing",
+      "optimization"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "regex-architect",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "Regex Architect",
+    "summary": "Build, test, and explain regular expressions for a goal.",
+    "description": "Designs a regex for a precise matching goal, validates it against positive and negative examples, explains each part, and warns about backtracking risk.",
+    "tags": [
+      "regex",
+      "text-processing",
+      "validation",
+      "parsing",
+      "patterns"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "dockerfile-author",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "Dockerfile Author",
+    "summary": "Write small, secure, well-cached Dockerfiles for any app.",
+    "description": "Authors multi-stage, non-root Dockerfiles tuned for small image size, fast cached rebuilds, and reduced attack surface, with a matching .dockerignore.",
+    "tags": [
+      "docker",
+      "containers",
+      "devops",
+      "security",
+      "build"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "github-actions-author",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "GitHub Actions Author",
+    "summary": "Author CI workflows with caching, gates, and least privilege.",
+    "description": "Writes GitHub Actions workflows tuned to the stack with dependency caching, status gates, scoped permissions, and proper secret handling.",
+    "tags": [
+      "ci-cd",
+      "github-actions",
+      "devops",
+      "automation",
+      "workflows"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "release-notes-writer",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "Release Notes Writer",
+    "summary": "Turn a range of commits into grouped release notes.",
+    "description": "Reads commit history between two points and produces release notes grouped by change type, with breaking changes surfaced and user-facing wording.",
+    "tags": [
+      "changelog",
+      "release",
+      "git",
+      "documentation",
+      "automation"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "a11y-audit",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "Accessibility Audit",
+    "summary": "Audit a UI for WCAG issues with concrete code fixes.",
+    "description": "Reviews UI markup and behavior against WCAG, finds real barriers for keyboard, screen-reader, and low-vision users, and gives prioritized code fixes.",
+    "tags": [
+      "accessibility",
+      "a11y",
+      "wcag",
+      "frontend",
+      "audit"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "threat-model",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "Threat Model",
+    "summary": "STRIDE-style threat model of a feature or system.",
+    "description": "Maps components, data flows, and trust boundaries, enumerates STRIDE threats per element, rates risk, and recommends prioritized mitigations.",
+    "tags": [
+      "security",
+      "threat-modeling",
+      "stride",
+      "design-review",
+      "risk"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "oncall-runbook",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "On-call Runbook",
+    "summary": "Generate an actionable runbook for an incident or service.",
+    "description": "Produces an on-call runbook covering detection signals, triage, copy-pasteable diagnosis and mitigation commands, verification, and escalation.",
+    "tags": [
+      "operations",
+      "oncall",
+      "incident-response",
+      "sre",
+      "runbook"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "migration-planner",
+    "type": "skill",
+    "version": "1.0.0",
+    "title": "Migration Planner",
+    "summary": "Plan a safe, staged data or code migration with rollback.",
+    "description": "Designs a staged migration using expand/contract and backfill-then-cutover, where each step is deployable, verifiable, and reversible.",
+    "tags": [
+      "migration",
+      "database",
+      "schema",
+      "planning",
+      "zero-downtime"
+    ],
+    "files": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "id": "scaffold-component",
+    "type": "command",
+    "version": "1.0.0",
+    "title": "/scaffold-component",
+    "summary": "Scaffold a new UI component with file, test, and story",
+    "description": "Generates a complete new UI component matching your repo's conventions, including a colocated test and a story file when a story system exists.",
+    "tags": [
+      "scaffold",
+      "component",
+      "frontend",
+      "testing",
+      "storybook"
+    ],
+    "files": [
+      "scaffold-component.md"
+    ]
+  },
+  {
+    "id": "add-tests",
+    "type": "command",
+    "version": "1.0.0",
+    "title": "/add-tests",
+    "summary": "Write thorough tests for a file or function",
+    "description": "Designs and writes tests covering happy paths, edge cases, and error paths using your project's existing test runner and conventions.",
+    "tags": [
+      "testing",
+      "unit-tests",
+      "coverage",
+      "quality",
+      "tdd"
+    ],
+    "files": [
+      "add-tests.md"
+    ]
+  },
+  {
+    "id": "explain-this",
+    "type": "command",
+    "version": "1.0.0",
+    "title": "/explain-this",
+    "summary": "Explain the selected code or input clearly",
+    "description": "Walks through what code does, how it works, its inputs and outputs, and the non-obvious gotchas, grounded in the actual implementation.",
+    "tags": [
+      "explain",
+      "understand",
+      "onboarding",
+      "documentation",
+      "learning"
+    ],
+    "files": [
+      "explain-this.md"
+    ]
+  },
+  {
+    "id": "optimize-code",
+    "type": "command",
+    "version": "1.0.0",
+    "title": "/optimize-code",
+    "summary": "Find and apply performance improvements",
+    "description": "Identifies real cost drivers (algorithmic, I/O, allocation, hot paths), applies the worthwhile fixes, and preserves behavior exactly.",
+    "tags": [
+      "performance",
+      "optimization",
+      "refactor",
+      "profiling",
+      "efficiency"
+    ],
+    "files": [
+      "optimize-code.md"
+    ]
+  },
+  {
+    "id": "find-bug",
+    "type": "command",
+    "version": "1.0.0",
+    "title": "/find-bug",
+    "summary": "Hunt a described bug and root-cause it before fixing",
+    "description": "Reproduces the bug, forms ranked hypotheses, traces back to the true root cause with evidence, then makes the smallest fix plus a regression test.",
+    "tags": [
+      "debugging",
+      "bug",
+      "root-cause",
+      "troubleshooting",
+      "fix"
+    ],
+    "files": [
+      "find-bug.md"
+    ]
+  },
+  {
+    "id": "write-docstrings",
+    "type": "command",
+    "version": "1.0.0",
+    "title": "/write-docstrings",
+    "summary": "Add docstrings or JSDoc matching project conventions",
+    "description": "Documents public symbols with the project's existing doc style, covering params, returns, errors, and examples, without changing any logic.",
+    "tags": [
+      "documentation",
+      "docstrings",
+      "jsdoc",
+      "comments",
+      "api"
+    ],
+    "files": [
+      "write-docstrings.md"
+    ]
+  },
+  {
+    "id": "to-typescript",
+    "type": "command",
+    "version": "1.0.0",
+    "title": "/to-typescript",
+    "summary": "Convert JavaScript to well-typed TypeScript",
+    "description": "Migrates JS to TypeScript with precise inferred types, real interfaces over any, and a clean type-check, preserving runtime behavior.",
+    "tags": [
+      "typescript",
+      "javascript",
+      "migration",
+      "types",
+      "refactor"
+    ],
+    "files": [
+      "to-typescript.md"
+    ]
+  },
+  {
+    "id": "sql-explain",
+    "type": "command",
+    "version": "1.0.0",
+    "title": "/sql-explain",
+    "summary": "Explain and optimize a SQL query",
+    "description": "Explains what a query does in plain language, flags correctness and performance traps, and proposes an equivalent faster rewrite with index advice.",
+    "tags": [
+      "sql",
+      "database",
+      "optimization",
+      "query",
+      "indexing"
+    ],
+    "files": [
+      "sql-explain.md"
+    ]
+  },
+  {
+    "id": "git-cleanup",
+    "type": "command",
+    "version": "1.0.0",
+    "title": "/git-cleanup",
+    "summary": "Review the working tree and propose a clean commit plan",
+    "description": "Reads your uncommitted changes and groups them into focused, self-contained commits with Conventional Commits messages before committing.",
+    "tags": [
+      "git",
+      "commits",
+      "cleanup",
+      "workflow",
+      "version-control"
+    ],
+    "files": [
+      "git-cleanup.md"
+    ]
+  },
+  {
+    "id": "summarize-diff",
+    "type": "command",
+    "version": "1.0.0",
+    "title": "/summarize-diff",
+    "summary": "Summarize the current diff for a reviewer",
+    "description": "Synthesizes the diff into a scannable review-ready summary: what changed and why, key changes, risk areas to scrutinize, and testing status.",
+    "tags": [
+      "git",
+      "diff",
+      "code-review",
+      "summary",
+      "pull-request"
+    ],
+    "files": [
+      "summarize-diff.md"
+    ]
+  },
+  {
+    "id": "make-readme",
+    "type": "command",
+    "version": "1.0.0",
+    "title": "/make-readme",
+    "summary": "Generate a README for this project",
+    "description": "Investigates the repo and writes an accurate, skimmable README with real install/usage commands, config, scripts, and structure.",
+    "tags": [
+      "readme",
+      "documentation",
+      "markdown",
+      "onboarding",
+      "project"
+    ],
+    "files": [
+      "make-readme.md"
+    ]
+  },
+  {
+    "id": "bump-version",
+    "type": "command",
+    "version": "1.0.0",
+    "title": "/bump-version",
+    "summary": "Bump version and update changelog (patch/minor/major)",
+    "description": "Computes the new semver version, updates it everywhere it's declared, and writes a Keep a Changelog entry from the unreleased changes.",
+    "tags": [
+      "versioning",
+      "semver",
+      "changelog",
+      "release",
+      "git"
+    ],
+    "files": [
+      "bump-version.md"
+    ]
+  },
+  {
+    "id": "concise-style",
+    "type": "style",
+    "version": "1.0.0",
+    "title": "Concise",
+    "summary": "Terse, high-signal answers with zero preamble",
+    "description": "Reshapes responses to be maximally dense and direct: answer first, no filler or hedging, bullets over paragraphs, while never hiding load-bearing caveats.",
+    "tags": [
+      "concise",
+      "terse",
+      "minimal",
+      "output-style",
+      "productivity"
+    ],
+    "files": [
+      "concise-style.md"
+    ]
+  },
+  {
+    "id": "mentor-style",
+    "type": "style",
+    "version": "1.0.0",
+    "title": "Mentor",
+    "summary": "Teaching tone that explains the why before the how",
+    "description": "Responds like a patient senior engineer: explains the underlying principle and trade-offs first, then the concrete steps, naming concepts and pitfalls.",
+    "tags": [
+      "mentor",
+      "teaching",
+      "learning",
+      "output-style",
+      "explanation"
+    ],
+    "files": [
+      "mentor-style.md"
+    ]
+  },
+  {
+    "id": "senior-reviewer-style",
+    "type": "style",
+    "version": "1.0.0",
+    "title": "Senior Reviewer",
+    "summary": "Blunt, direct senior-engineer code-review voice",
+    "description": "Reshapes responses into a blunt code-review voice: a verdict up front, prioritized blockers/should-fix/nits, concrete fixes, and an honest bottom line.",
+    "tags": [
+      "code-review",
+      "senior",
+      "blunt",
+      "output-style",
+      "feedback"
+    ],
+    "files": [
+      "senior-reviewer-style.md"
+    ]
+  },
+  {
+    "id": "plain-english-style",
+    "type": "style",
+    "version": "1.0.0",
+    "title": "Plain English",
+    "summary": "No jargon; explain like to a smart non-expert",
+    "description": "Strips jargon and uses concrete analogies and short sentences so a smart non-expert genuinely understands, without oversimplifying to the point of being wrong.",
+    "tags": [
+      "plain-english",
+      "accessible",
+      "no-jargon",
+      "output-style",
+      "clarity"
+    ],
+    "files": [
+      "plain-english-style.md"
+    ]
+  },
+  {
+    "id": "exec-summary-style",
+    "type": "style",
+    "version": "1.0.0",
+    "title": "Exec Summary",
+    "summary": "Lead with the answer and bullets; details come after",
+    "description": "Structures responses as a briefing: a decisive bottom line first, then high-impact bullets, then supporting detail, with risks flagged up top.",
+    "tags": [
+      "exec-summary",
+      "briefing",
+      "decisive",
+      "output-style",
+      "bullets"
+    ],
+    "files": [
+      "exec-summary-style.md"
+    ]
+  }
+]
